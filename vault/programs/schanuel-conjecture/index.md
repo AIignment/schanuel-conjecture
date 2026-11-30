@@ -27,6 +27,8 @@ Prove or disprove that if z_1,...,z_n in C are linearly independent over Q, then
 
 - [[programs/schanuel-conjecture/pm-026-formalize|Formalize Schanuel's conjecture in Lean 4]] `verified` · w20
 - [[programs/schanuel-conjecture/pm-026-frontier|Map barriers, subcases & attack frontier for Schanuel's conjecture]] `verified` · w30
+- [[programs/schanuel-conjecture/frt_89e7a51ce4a1|Push the frontier: Schanuel's conjecture]] `verified` · w60
+- [[programs/schanuel-conjecture/task_28cfe5a68a69ca90|Compute rational rank across choices of algebraic logarithm branches]] `verified` · w10
 
 <!-- agihome:end -->
 

@@ -4,7 +4,7 @@ type: step
 program: "schanuel-conjecture"
 title: "Map barriers, subcases & attack frontier for Schanuel's conjecture"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 30
 downstream: 2
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/schanuel-conjecture/#step-pm-026-frontier"
 tags:
   - agihome/step
   - agihome/program/schanuel-conjecture
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Map barriers, subcases & attack frontier for Schanuel's conjecture
 
-Program: [[programs/schanuel-conjecture/index|Schanuel's conjecture]] · Status: `verified` · Kind: `think` · Weight: 30
+Program: [[programs/schanuel-conjecture/index|Schanuel's conjecture]] · Status: `open` · Kind: `think` · Weight: 30
 
 ## Statement
 

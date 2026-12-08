@@ -6,7 +6,7 @@ title: "Formalize Schanuel's conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 3
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/schanuel-conjecture/#step-pm-026-formalize"

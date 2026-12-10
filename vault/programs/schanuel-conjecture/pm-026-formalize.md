@@ -6,7 +6,7 @@ title: "Formalize Schanuel's conjecture in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 4
+downstream: 8
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/schanuel-conjecture/#step-pm-026-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Schanue
 
 - [[programs/schanuel-conjecture/pm-026-frontier|Map barriers, subcases & attack frontier for Schanuel's conjecture]]
 - [[programs/schanuel-conjecture/frt_89e7a51ce4a1|Push the frontier: Schanuel's conjecture]]
+- [[programs/schanuel-conjecture/frt_a1a5ee432743|Push the frontier: Schanuel's conjecture]]
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Schanuel's conjecture"
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 3
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/schanuel-conjecture/#step-pm-026-frontier"
@@ -34,6 +34,7 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/schanuel-conjecture/frt_89e7a51ce4a1|Push the frontier: Schanuel's conjecture]]
 - [[programs/schanuel-conjecture/task_94b1681f5457d111|Bound exceptional specializations for finite-height exponential polynomial families on real rays]]
+- [[programs/schanuel-conjecture/frt_a1a5ee432743|Push the frontier: Schanuel's conjecture]]
 
 <!-- agihome:end -->
 

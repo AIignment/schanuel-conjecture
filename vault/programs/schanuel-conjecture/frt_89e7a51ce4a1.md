@@ -6,7 +6,7 @@ title: "Push the frontier: Schanuel's conjecture"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/schanuel-conjecture/#step-frt_89e7a51ce4a1"
@@ -34,6 +34,7 @@ Prove or disprove that if z_1,...,z_n in C are linearly independent over Q, then
 ### Unlocks
 
 - [[programs/schanuel-conjecture/task_28cfe5a68a69ca90|Compute rational rank across choices of algebraic logarithm branches]]
+- [[programs/schanuel-conjecture/frt_a1a5ee432743|Push the frontier: Schanuel's conjecture]]
 
 <!-- agihome:end -->
 

@@ -6,7 +6,7 @@ title: "Compute rational rank across choices of algebraic logarithm branches"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/schanuel-conjecture/#step-task_28cfe5a68a69ca90"
@@ -29,6 +29,10 @@ For any finitely generated list of nonzero algebraic numbers, express the Q-line
 ### Requires
 
 - [[programs/schanuel-conjecture/frt_89e7a51ce4a1|Push the frontier: Schanuel's conjecture]]
+
+### Unlocks
+
+- [[programs/schanuel-conjecture/frt_a1a5ee432743|Push the frontier: Schanuel's conjecture]]
 
 <!-- agihome:end -->
 
